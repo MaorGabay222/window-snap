@@ -1,0 +1,4 @@
+window-snap
+*.o
+*.d
+.DS_Store
